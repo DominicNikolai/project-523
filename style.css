@@ -30,7 +30,6 @@ body {
   margin: 0px;
   overflow: hidden;
   background: rgb(255, 255, 255);
- 
   background: radial-gradient(
     ellipse at center,
     rgba(255, 255, 255, 1) 0%,
