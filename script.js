@@ -1,7 +1,7 @@
 class DrawWorm {
   constructor() {
-    this.canvas = document.getElementById("canvas");
-    this.ctx = this.canvas.getContext("2d");
+    this.canvas = document.getElementById('canvas');
+    this.ctx = this.canvas.getContext('2d');
 
     this.width = window.innerWidth;
     this.height = window.innerHeight;
@@ -23,18 +23,18 @@ class DrawWorm {
   }
 
   bindEvents() {
-    this.canvas.addEventListener("mousemove", e => {
+    this.canvas.addEventListener('mousemove', e => {
       this.mouse.x = e.offsetX;
       this.mouse.y = e.offsetY;
     });
 
-    this.canvas.addEventListener("touchmove", e => {
+    this.canvas.addEventListener('touchmove', e => {
       e.preventDefault();
       this.mouse.x = e.touches[0].pageX;
       this.mouse.y = e.touches[0].pageY;
     });
 
-    this.canvas.addEventListener("click", e => {
+    this.canvas.addEventListener('click', e => {
       e.preventDefault();
       this.canvas.width = this.canvas.width;
       this.vms = [];
@@ -87,7 +87,7 @@ class DrawWorm {
     this.ctx.lineTo(pp2x, pp2y);
     this.ctx.quadraticCurveTo(obj.c2x, obj.c2y, obj.p2x, obj.p2y);
     this.ctx.closePath();
-    this.ctx.fillStyle = "#000";
+    this.ctx.fillStyle = '#000';
     this.ctx.fill();
 
     obj.c1x = cc1x;
@@ -119,7 +119,7 @@ class DrawWorm {
     this.ctx.beginPath();
     this.ctx.moveTo(this.px, this.py);
     this.ctx.lineTo(x, y);
-    this.ctx.strokeStyle = "#000";
+    this.ctx.strokeStyle = '#000';
     this.ctx.stroke();
     this.ctx.closePath();
 
